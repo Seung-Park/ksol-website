@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>문의하기 | K-Solutions</title>
+    <meta name="description" content="무료 상담 신청 - K-Solutions 전문가와 상담하세요">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        .contact-page {
+            padding: 8rem 0 4rem;
+            margin-top: 80px;
+        }
+        
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: var(--spacing-xl);
+            align-items: start;
+        }
+        
+        .contact-info {
+            background: var(--gradient-primary);
+            color: var(--white);
+            padding: var(--spacing-lg);
+            border-radius: 12px;
+        }
+        
+        .contact-info h2 {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .contact-item {
+            margin-bottom: var(--spacing-md);
+            padding-bottom: var(--spacing-md);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        
+        .contact-item:last-child {
+            border-bottom: none;
+        }
+        
+        .contact-item h4 {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-bottom: 0.5rem;
+        }
+        
+        .contact-item p,
+        .contact-item a {
+            font-size: 1.2rem;
+            color: var(--white);
+            text-decoration: none;
+        }
+        
+        .contact-item a:hover {
+            color: var(--primary-gold);
+        }
+        
+        .contact-form {
+            background: var(--white);
+            padding: var(--spacing-lg);
+            border-radius: 12px;
+            box-shadow: var(--shadow-lg);
+        }
+        
+        .contact-form h2 {
+            font-family: var(--font-display);
+            font-size: 2rem;
+            color: var(--primary-dark);
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .form-group {
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .form-label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: var(--dark-gray);
+        }
+        
+        .form-input,
+        .form-select,
+        .form-textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 2px solid var(--light-gray);
+            border-radius: 6px;
+            font-family: var(--font-body);
+            font-size: 1rem;
+            transition: var(--transition-base);
+        }
+        
+        .form-input:focus,
+        .form-select:focus,
+        .form-textarea:focus {
+            outline: none;
+            border-color: var(--primary-blue);
+        }
+        
+        .form-textarea {
+            min-height: 150px;
+            resize: vertical;
+        }
+        
+        .form-submit {
+            width: 100%;
+            padding: 1rem 2rem;
+            background: var(--primary-blue);
+            color: var(--white);
+            border: none;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition-base);
+        }
+        
+        .form-submit:hover {
+            background: var(--accent-blue);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-md);
+        }
+        
+        .form-submit:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+        }
+        
+        .success-message {
+            display: none;
+            padding: 1rem;
+            background: #10b981;
+            color: white;
+            border-radius: 6px;
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .success-message.show {
+            display: block;
+        }
+        
+        @media (max-width: 968px) {
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .contact-info {
+                order: 2;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-k">K</span><span class="logo-sol">-SOL</span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="index.html" class="nav-link" data-ko="홈" data-en="Home">홈</a>
+                <a href="new-business.html" class="nav-link" data-ko="신규사업" data-en="New Business">신규사업</a>
+                <a href="real-estate.html" class="nav-link" data-ko="부동산 & 사업체" data-en="Real Estate">부동산 & 사업체</a>
+                <a href="tax-accounting.html" class="nav-link" data-ko="세무 & 회계" data-en="Tax & Accounting">세무 & 회계</a>
+                <a href="columns.html" class="nav-link" data-ko="칼럼" data-en="Columns">칼럼</a>
+                <a href="contact.html" class="nav-link nav-link-contact active" data-ko="문의하기" data-en="Contact">문의하기</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle">
+                    <span class="lang-option active" data-lang="ko">한국어</span>
+                    <span class="lang-divider">|</span>
+                    <span class="lang-option" data-lang="en">English</span>
+                </button>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Page -->
+    <section class="contact-page">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form">
+                    <h2 data-ko="무료 상담 신청" data-en="Request Free Consultation">무료 상담 신청</h2>
+                    
+                    <div id="successMessage" class="success-message">
+                        <p data-ko="문의가 성공적으로 전송되었습니다. 빠른 시일 내에 연락드리겠습니다." 
+                           data-en="Your inquiry has been sent successfully. We will contact you soon.">
+                            문의가 성공적으로 전송되었습니다. 빠른 시일 내에 연락드리겠습니다.
+                        </p>
+                    </div>
+                    
+                    <!-- Netlify Form -->
+                    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="contactForm">
+                        <input type="hidden" name="form-name" value="contact">
+                        <p style="display: none;">
+                            <label>Don't fill this out: <input name="bot-field"></label>
+                        </p>
+                        
+                        <div class="form-group">
+                            <label class="form-label" data-ko="이름 *" data-en="Name *">이름 *</label>
+                            <input type="text" name="name" class="form-input" required 
+                                   data-ko="이름을 입력하세요" data-en="Enter your name" placeholder="이름을 입력하세요">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" data-ko="이메일 *" data-en="Email *">이메일 *</label>
+                            <input type="email" name="email" class="form-input" required 
+                                   data-ko="이메일을 입력하세요" data-en="Enter your email" placeholder="이메일을 입력하세요">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" data-ko="전화번호 *" data-en="Phone *">전화번호 *</label>
+                            <input type="tel" name="phone" class="form-input" required 
+                                   data-ko="전화번호를 입력하세요" data-en="Enter your phone number" placeholder="전화번호를 입력하세요">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" data-ko="상담 분야 *" data-en="Consultation Area *">상담 분야 *</label>
+                            <select name="service" class="form-select" required>
+                                <option value="" data-ko="선택하세요" data-en="Select">선택하세요</option>
+                                <option value="new-business" data-ko="신규사업 & 이민" data-en="New Business & Immigration">신규사업 & 이민</option>
+                                <option value="real-estate" data-ko="부동산 & 사업체 매매" data-en="Real Estate & Business Sales">부동산 & 사업체 매매</option>
+                                <option value="tax" data-ko="세무 & 회계" data-en="Tax & Accounting">세무 & 회계</option>
+                                <option value="loan" data-ko="융자" data-en="Loan">융자</option>
+                                <option value="other" data-ko="기타" data-en="Other">기타</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" data-ko="문의 내용 *" data-en="Message *">문의 내용 *</label>
+                            <textarea name="message" class="form-textarea" required 
+                                      data-ko="문의 내용을 입력하세요" data-en="Enter your message" placeholder="문의 내용을 입력하세요"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="form-submit" data-ko="상담 신청하기" data-en="Submit Inquiry">상담 신청하기</button>
+                    </form>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2 data-ko="연락처" data-en="Contact Information">연락처</h2>
+                    
+                    <div class="contact-item">
+                        <h4 data-ko="전화" data-en="Phone">전화</h4>
+                        <a href="tel:425-800-7796">425-800-7796</a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h4 data-ko="이메일" data-en="Email">이메일</h4>
+                        <a href="mailto:ksoltax@gmail.com">ksoltax@gmail.com</a>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h4 data-ko="서비스 지역" data-en="Service Area">서비스 지역</h4>
+                        <p data-ko="워싱턴주 전역" data-en="Statewide Washington">워싱턴주 전역</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h4 data-ko="근무시간" data-en="Business Hours">근무시간</h4>
+                        <p data-ko="월-금: 9:00 AM - 6:00 PM" data-en="Mon-Fri: 9:00 AM - 6:00 PM">월-금: 9:00 AM - 6:00 PM</p>
+                        <p data-ko="토: 10:00 AM - 3:00 PM" data-en="Sat: 10:00 AM - 3:00 PM">토: 10:00 AM - 3:00 PM</p>
+                        <p data-ko="일: 예약 상담" data-en="Sun: By Appointment">일: 예약 상담</p>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <h4 data-ko="전문 분야" data-en="Expertise">전문 분야</h4>
+                        <p data-ko="부동산 브로커 | 세무사 | M&A 어드바이저" data-en="Real Estate Broker | Tax Accountant | M&A Advisor">
+                            부동산 브로커 | 세무사 | M&A 어드바이저
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">K-Solutions</h3>
+                    <p class="footer-description" data-ko="워싱턴주 한인 커뮤니티를 위한 종합 부동산 및 세무 솔루션" 
+                       data-en="Comprehensive real estate and tax solutions for Washington State Korean community">
+                        워싱턴주 한인 커뮤니티를 위한 종합 부동산 및 세무 솔루션
+                    </p>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle" data-ko="서비스" data-en="Services">서비스</h4>
+                    <ul class="footer-links">
+                        <li><a href="new-business.html" data-ko="신규사업 & 이민" data-en="New Business">신규사업 & 이민</a></li>
+                        <li><a href="real-estate.html" data-ko="부동산 & 사업체" data-en="Real Estate">부동산 & 사업체</a></li>
+                        <li><a href="tax-accounting.html" data-ko="세무 & 회계" data-en="Tax & Accounting">세무 & 회계</a></li>
+                        <li><a href="columns.html" data-ko="칼럼" data-en="Columns">칼럼</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle" data-ko="연락처" data-en="Contact">연락처</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <strong data-ko="전화" data-en="Phone">전화</strong>
+                            <a href="tel:425-800-7796">425-800-7796</a>
+                        </li>
+                        <li>
+                            <strong data-ko="이메일" data-en="Email">이메일</strong>
+                            <a href="mailto:ksoltax@gmail.com">ksoltax@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 class="footer-subtitle" data-ko="근무시간" data-en="Business Hours">근무시간</h4>
+                    <ul class="footer-hours">
+                        <li data-ko="월-금: 9:00 AM - 6:00 PM" data-en="Mon-Fri: 9:00 AM - 6:00 PM">월-금: 9:00 AM - 6:00 PM</li>
+                        <li data-ko="토: 10:00 AM - 3:00 PM" data-en="Sat: 10:00 AM - 3:00 PM">토: 10:00 AM - 3:00 PM</li>
+                        <li data-ko="일: 예약 상담" data-en="Sun: By Appointment">일: 예약 상담</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 K-Solutions. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Handle form submission
+        const form = document.getElementById('contactForm');
+        const successMessage = document.getElementById('successMessage');
+        
+        form.addEventListener('submit', function(e) {
+            // Netlify handles the submission, but we'll show success message on page
+            setTimeout(() => {
+                successMessage.classList.add('show');
+                form.reset();
+                
+                // Hide message after 5 seconds
+                setTimeout(() => {
+                    successMessage.classList.remove('show');
+                }, 5000);
+            }, 500);
+        });
+    </script>
+</body>
+</html>
