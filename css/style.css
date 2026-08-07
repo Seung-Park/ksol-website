@@ -4,12 +4,12 @@
 
 :root {
     /* Color Palette - Refined Professional */
-    --primary-dark: #1a2332;
-    --primary-blue: #2563eb;
-    --primary-gold: #d4a574;
-    --accent-gold: #b8935f;
-    --accent-blue: #1e40af;
-    
+    --primary-dark: #334049;
+    --primary-blue: #61b9b1;
+    --primary-gold: #8ed0ca;
+    --accent-gold: #4fa49c;
+    --accent-blue: #4fa49c;
+
     /* Neutrals */
     --white: #ffffff;
     --off-white: #f8f9fa;
@@ -17,16 +17,16 @@
     --medium-gray: #9ca3af;
     --dark-gray: #374151;
     --charcoal: #1f2937;
-    
+
     /* Gradients */
-    --gradient-primary: linear-gradient(135deg, #1a2332 0%, #2563eb 100%);
-    --gradient-gold: linear-gradient(135deg, #d4a574 0%, #b8935f 100%);
-    --gradient-overlay: linear-gradient(180deg, rgba(26, 35, 50, 0.9) 0%, rgba(26, 35, 50, 0.7) 100%);
-    
+    --gradient-primary: linear-gradient(135deg, #334049 0%, #4fa49c 100%);
+    --gradient-gold: linear-gradient(135deg, #8ed0ca 0%, #4fa49c 100%);
+    --gradient-overlay: linear-gradient(180deg, rgba(51, 64, 73, 0.9) 0%, rgba(51, 64, 73, 0.72) 100%);
+
     /* Typography */
     --font-display: 'Playfair Display', serif;
     --font-body: 'Noto Sans KR', sans-serif;
-    
+
     /* Spacing */
     --container-max: 1200px;
     --spacing-xs: 0.5rem;
@@ -34,11 +34,11 @@
     --spacing-md: 2rem;
     --spacing-lg: 4rem;
     --spacing-xl: 6rem;
-    
+
     /* Transitions */
     --transition-base: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
     --transition-slow: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
-    
+
     /* Shadows */
     --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
     --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
@@ -249,7 +249,7 @@ body {
     content: '';
     position: absolute;
     inset: 0;
-    background: 
+    background:
         radial-gradient(circle at 20% 50%, rgba(212, 165, 116, 0.15) 0%, transparent 50%),
         radial-gradient(circle at 80% 50%, rgba(37, 99, 235, 0.15) 0%, transparent 50%);
 }
@@ -799,20 +799,20 @@ body {
     .nav-links {
         display: none;
     }
-    
+
     .mobile-menu-toggle {
         display: flex;
     }
-    
+
     .why-ksol-content {
         grid-template-columns: 1fr;
     }
-    
+
     .why-ksol-image {
         order: -1;
         height: 300px;
     }
-    
+
     .hero-stats {
         gap: var(--spacing-md);
     }
@@ -822,20 +822,20 @@ body {
     .hero-cta {
         flex-direction: column;
     }
-    
+
     .hero-stats {
         flex-direction: column;
         gap: var(--spacing-sm);
     }
-    
+
     .stat-number {
         font-size: 2.5rem;
     }
-    
+
     .footer-content {
         grid-template-columns: 1fr;
     }
-    
+
     .cta-actions {
         flex-direction: column;
     }

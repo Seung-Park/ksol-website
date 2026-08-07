@@ -73,7 +73,7 @@ Value: [your-site-name].netlify.app
 1. Go to **Netlify Dashboard** → **Forms**
 2. You should see "contact" form listed
 3. Click **"Settings"** → **"Form notifications"**
-4. Add notification to: `ksoltax@gmail.com`
+4. Add notification to: `realtor425@gmail.com`
 5. Test the form after deployment
 
 ## Post-Deployment
@@ -162,7 +162,7 @@ Value: [your-site-name].netlify.app
 ## Support Contacts
 
 **Netlify Support**: https://www.netlify.com/support/
-**Email**: ksoltax@gmail.com
+**Email**: realtor425@gmail.com
 **Phone**: 425-800-7796
 
 ---

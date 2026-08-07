@@ -214,7 +214,7 @@ Here's a complete example:
 ## Need Help?
 
 If you're stuck or have questions:
-- Email: ksoltax@gmail.com
+- Email: realtor425@gmail.com
 - Phone: 425-800-7796
 
 ## JSON Validation
