@@ -1,6 +1,6 @@
 # K-SOL Website Redesign
 
-Modern, professional, bilingual (Korean/English) website for K-Solutions - Real Estate, Tax, and Business Advisory Services.
+Modern, professional, bilingual (Korean/English) website for KSOL.INFO - Real Estate, Tax, and Business Advisory Services.
 
 ## 🌟 Features
 
@@ -118,7 +118,7 @@ Edit `articles/articles.json`:
 }
 ```
 
-**Categories**: 
+**Categories**:
 - 부동산 / Real Estate
 - 세무 / Tax
 - 사업체 / Business
@@ -221,12 +221,12 @@ To add Google Analytics:
 ## 🆘 Support
 
 For issues or questions:
-- Email: ksoltax@gmail.com
+- Email: realtor425@gmail.com
 - Phone: 425-800-7796
 
 ## 📄 License
 
-© 2025 K-Solutions. All rights reserved.
+© 2026 American Dream Ventures, Inc. All rights reserved.
 
 ---
 

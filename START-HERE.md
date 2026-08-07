@@ -136,7 +136,7 @@ Just edit the HTML files directly!
 After deployment:
 1. **Netlify Dashboard** → **Forms** → **contact**
 2. **Settings** → **Form notifications**
-3. Add email: `ksoltax@gmail.com`
+3. Add email: `realtor425@gmail.com`
 4. Test by submitting the form
 
 ## 🌐 Browser Compatibility
@@ -204,7 +204,7 @@ After deployment:
 - https://www.netlify.com/support/
 
 **Contact**:
-- Email: ksoltax@gmail.com
+- Email: realtor425@gmail.com
 - Phone: 425-800-7796
 
 ## 🔍 Quality Checklist

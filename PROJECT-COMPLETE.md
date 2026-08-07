@@ -195,7 +195,7 @@ Just edit the HTML files!
 - **ARTICLE-TEMPLATE.md** - Content guide
 
 ### Need Help?
-- **Email**: ksoltax@gmail.com
+- **Email**: realtor425@gmail.com
 - **Phone**: 425-800-7796
 - **Netlify Docs**: https://docs.netlify.com/
 
